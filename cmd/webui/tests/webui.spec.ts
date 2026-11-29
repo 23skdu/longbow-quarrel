@@ -12,11 +12,11 @@ test.describe('Page Load', () => {
   });
 
   test('should load the main page successfully', async ({ page }) => {
-    await expect(page).toHaveTitle(/Longbow-Quarrel/);
+    await expect(page).toHaveTitle(/Quarrel/);
   });
 
   test('should display the header with title and version', async ({ page }) => {
-    await expect(page.locator('h1')).toContainText('Longbow-Quarrel');
+    await expect(page.locator('h1')).toContainText('Quarrel');
     await expect(page.locator('.version')).toBeVisible();
   });
 
@@ -28,7 +28,7 @@ test.describe('Page Load', () => {
   });
 
   test('should display welcome message', async ({ page }) => {
-    await expect(page.locator('.welcome-message h2')).toContainText('Welcome to Longbow-Quarrel');
+    await expect(page.locator('.welcome-message h2')).toContainText('Welcome to Quarrel');
     await expect(page.locator('.welcome-message p')).toContainText('Select a model');
   });
 

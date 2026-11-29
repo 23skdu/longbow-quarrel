@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/23skdu/longbow-quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/engine"
 )
 
 // ErrQueueFull is returned by an adapter when the request queue is saturated.

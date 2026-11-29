@@ -2,7 +2,7 @@
 
 package simd
 
-import "github.com/23skdu/longbow-quarrel/internal/mathx"
+import "github.com/23skdu/quarrel/internal/mathx"
 
 // SoftmaxAVX2 computes softmax (scalar fallback when CGO disabled)
 func SoftmaxAVX2(x []float32) {

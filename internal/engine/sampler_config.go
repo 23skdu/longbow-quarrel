@@ -1,6 +1,6 @@
 package engine
 
-import "github.com/23skdu/longbow-quarrel/internal/sampler"
+import "github.com/23skdu/quarrel/internal/sampler"
 
 type SamplerConfig struct {
 	Temperature      float64

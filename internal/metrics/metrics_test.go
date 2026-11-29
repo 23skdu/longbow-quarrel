@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/promtest"
+	"github.com/23skdu/quarrel/internal/promtest"
 )
 
 func TestMetricsExistence(t *testing.T) {

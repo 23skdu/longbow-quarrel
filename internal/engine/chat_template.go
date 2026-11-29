@@ -3,7 +3,7 @@ package engine
 import (
 	"fmt"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // LoadGGUFChatTemplate reads the model's Jinja2 chat template from a GGUF

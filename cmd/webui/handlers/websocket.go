@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/cmd/webui/config"
-	"github.com/23skdu/longbow-quarrel/cmd/webui/engine"
+	"github.com/23skdu/quarrel/cmd/webui/config"
+	"github.com/23skdu/quarrel/cmd/webui/engine"
 	"github.com/gorilla/websocket"
 )
 

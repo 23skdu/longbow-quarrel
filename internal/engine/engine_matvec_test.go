@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 // TestCPUWeightsMatVec covers the matrix-vector product that every

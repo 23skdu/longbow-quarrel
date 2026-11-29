@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // IVFIndex implements Inverted File indexing with multi-probe search.

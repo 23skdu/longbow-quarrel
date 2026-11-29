@@ -1,6 +1,6 @@
-# Longbow-Quarrel WebUI Tests
+# Quarrel WebUI Tests
 
-This directory contains Playwright tests for the Longbow-Quarrel WebUI.
+This directory contains Playwright tests for the Quarrel WebUI.
 
 ## Prerequisites
 

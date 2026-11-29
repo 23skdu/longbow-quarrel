@@ -61,7 +61,7 @@ func init() {
 func main() {
 	flag.Parse()
 
-	fmt.Println("Longbow-Quarrel WebUI Load Benchmark")
+	fmt.Println("Quarrel WebUI Load Benchmark")
 	fmt.Println("=====================================")
 	fmt.Printf("Base URL:     %s\n", config.BaseURL)
 	fmt.Printf("Clients:      %d\n", config.NumClients)

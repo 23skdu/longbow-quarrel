@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 	"github.com/apache/arrow-go/v18/arrow/flight"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"

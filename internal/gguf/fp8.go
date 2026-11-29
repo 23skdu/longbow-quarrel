@@ -1,7 +1,7 @@
 package gguf
 
 import (
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // The FP8 conversions live here, in the lowest-level package that both the

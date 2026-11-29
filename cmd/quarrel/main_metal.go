@@ -14,16 +14,16 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/logger"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
-	"github.com/23skdu/longbow-quarrel/internal/ollama"
-	"github.com/23skdu/longbow-quarrel/internal/simd"
-	"github.com/23skdu/longbow-quarrel/internal/telemetry"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/ollama"
+	"github.com/23skdu/quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/telemetry"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 )
 
@@ -68,7 +68,7 @@ func main() {
 		os.Exit(1)
 	}
 
-	fmt.Printf("=== Longbow-Quarrel Metal ===\n")
+	fmt.Printf("=== Quarrel Metal ===\n")
 	metrics.RecordSIMDLevel(simd.GetCPULevel())
 	if simd.SIMDMetricsEnabled() {
 		fmt.Println("SIMD kernel instrumentation: on")

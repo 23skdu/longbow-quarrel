@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 // Priority levels for inference requests (higher = more important)

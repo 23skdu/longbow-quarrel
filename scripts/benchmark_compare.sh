@@ -36,7 +36,7 @@ if [[ -z "$MODEL" ]]; then
 fi
 
 echo "===================================================="
-echo "Benchmarking: longbow-quarrel vs llama.cpp"
+echo "Benchmarking: quarrel vs llama.cpp"
 echo "Model: $MODEL"
 echo "Prompt: '$PROMPT'"
 echo "Tokens: $N_TOKENS"
@@ -51,8 +51,8 @@ if [ -z "$LLAMA_TPS" ]; then
     LLAMA_TPS="N/A"
 fi
 
-# 2. Run longbow-quarrel
-echo "[2/2] Running longbow-quarrel..."
+# 2. Run quarrel
+echo "[2/2] Running quarrel..."
 if [[ "$PROFILE" == "true" ]]; then
     # Run in background to capture pprof
     "$QUARREL" -model "$MODEL" -n 100 -prompt "$PROMPT" > quarrel.log 2>&1 &
@@ -96,7 +96,7 @@ echo "----------------------------------------------------"
 printf "%-20s | %-15s | %s\n" "Implementation" "Perf (t/s)" "Output Snippet"
 printf "%-20s | %-15s | %s\n" "----------------" "----------" "--------------"
 printf "%-20s | %-15s | %s\n" "llama.cpp (bench)" "$LLAMA_TPS" "(benchmark only)"
-printf "%-20s | %-15s | %s\n" "longbow-quarrel" "$QUARREL_TPS" "${QUARREL_TEXT:0:50}..."
+printf "%-20s | %-15s | %s\n" "quarrel" "$QUARREL_TPS" "${QUARREL_TEXT:0:50}..."
 echo "----------------------------------------------------"
 
 # Performance Comparison
@@ -104,5 +104,5 @@ if [ -n "$LLAMA_TPS" ] && [ -n "$QUARREL_TPS" ]; then
     RATIO=$(echo "scale=2; $QUARREL_TPS / $LLAMA_TPS * 100" | bc)
     echo ""
     echo "PERFORMANCE:"
-    echo "longbow-quarrel is at ${RATIO}% of llama.cpp throughput."
+    echo "quarrel is at ${RATIO}% of llama.cpp throughput."
 fi

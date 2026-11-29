@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 // ===== Logit Distribution Analysis Tests (Item 3 from docs/next_steps.md) =====

@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // resultHeap implements a min-heap for keeping track of the top-k highest scoring items.

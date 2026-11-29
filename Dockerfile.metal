@@ -1,5 +1,5 @@
 # =============================================================================
-# Longbow-Quarrel - Apple Metal Build
+# Quarrel - Apple Metal Build
 # =============================================================================
 # This Dockerfile builds Quarrel with Metal acceleration for macOS arm64.
 # Uses Apple Metal for GPU acceleration on Apple Silicon.
@@ -15,8 +15,8 @@
 # (o64-clang) + cctools (lipo) + macOS SDK, which are NOT installed
 # by default. Install them in your own builder image, or build on Mac.
 #
-# Build:    docker build -f Dockerfile.metal -t longbow-quarrel:metal .
-# Run:      docker run --device metal -v $(pwd)/models:/data longbow-quarrel:metal --model /data/model.gguf
+# Build:    docker build -f Dockerfile.metal -t quarrel:metal .
+# Run:      docker run --device metal -v $(pwd)/models:/data quarrel:metal --model /data/model.gguf
 # =============================================================================
 
 # -----------------------------------------------------------------------------
@@ -49,7 +49,7 @@ RUN if ! command -v o64-clang >/dev/null 2>&1; then echo "ERROR: o64-clang not f
 
 # -----------------------------------------------------------------------------
 # Runtime Stage: Artifact carrier (darwin binary cannot execute on Linux)
-# Extract with: docker create --name m longbow-quarrel:metal && docker cp m:/app/quarrel ./quarrel-metal
+# Extract with: docker create --name m quarrel:metal && docker cp m:/app/quarrel ./quarrel-metal
 # -----------------------------------------------------------------------------
 FROM alpine:3.24
 
@@ -82,6 +82,6 @@ CMD ["./quarrel", "--version"]
 # - Metal is enabled by default on macOS
 #
 # Run:
-#   docker run -v $(pwd)/models:/data longbow-quarrel:metal --model /data/model.gguf
+#   docker run -v $(pwd)/models:/data quarrel:metal --model /data/model.gguf
 #
 # =============================================================================

@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
-	"github.com/23skdu/longbow-quarrel/internal/promtest"
+	"github.com/23skdu/quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/promtest"
 )
 
 func TestNumericalStability_Metrics_Recording(t *testing.T) {

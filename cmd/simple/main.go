@@ -7,11 +7,11 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/models"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/models"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 )
 
 func main() {
@@ -42,7 +42,7 @@ func main() {
 		*modelPath = resolved
 	}
 
-	fmt.Printf("=== Longbow-Quarrel Cross-Platform CLI ===\n")
+	fmt.Printf("=== Quarrel Cross-Platform CLI ===\n")
 	fmt.Printf("Go Version: %s\n", runtime.Version())
 	fmt.Printf("NumCPU: %d\n", runtime.NumCPU())
 	fmt.Printf("Model: %s\n", *modelPath)

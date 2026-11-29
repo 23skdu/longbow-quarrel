@@ -5,10 +5,10 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/api"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/logger"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/api"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 )
 
 // apiServer bundles the REST API server with the address it listens on, so

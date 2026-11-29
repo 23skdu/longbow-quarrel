@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // TestQ4K_RealWeights_Mistral tests Q4K with actual Mistral weights

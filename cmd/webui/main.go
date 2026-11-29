@@ -14,9 +14,9 @@ import (
 
 	"net/http/pprof"
 
-	"github.com/23skdu/longbow-quarrel/cmd/webui/config"
-	"github.com/23skdu/longbow-quarrel/cmd/webui/handlers"
-	"github.com/23skdu/longbow-quarrel/cmd/webui/templates"
+	"github.com/23skdu/quarrel/cmd/webui/config"
+	"github.com/23skdu/quarrel/cmd/webui/handlers"
+	"github.com/23skdu/quarrel/cmd/webui/templates"
 )
 
 var (
@@ -107,7 +107,7 @@ func main() {
 		}
 	})
 
-	log.Printf("Starting Longbow-Quarrel WebUI v%s on %s:%d", handlers.Version, cfg.Host, cfg.Port)
+	log.Printf("Starting Quarrel WebUI v%s on %s:%d", handlers.Version, cfg.Host, cfg.Port)
 	log.Printf("Metrics available at http://%s:%d/metrics", cfg.Host, cfg.MetricsPort)
 	if cfg.APIKey == "" {
 		log.Printf("WARNING: no API key configured (set -api-key or $%s); the API is unauthenticated", config.EnvAPIKey)

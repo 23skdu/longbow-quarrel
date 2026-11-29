@@ -4,9 +4,9 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/simd"
 )
 
 func TestGemma4MultiTokenInference(t *testing.T) {

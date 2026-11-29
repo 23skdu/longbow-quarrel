@@ -1,7 +1,7 @@
 package simd
 
 import (
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // TurboQuantType represents the bit depth for TurboQuant encoding

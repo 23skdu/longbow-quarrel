@@ -8,10 +8,10 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/cpu"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/cpu"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 )
 
 var (
@@ -131,7 +131,7 @@ func main() {
 		return
 	}
 
-	fmt.Println("=== Longbow-Quarrel CPU Kernel Benchmark ===")
+	fmt.Println("=== Quarrel CPU Kernel Benchmark ===")
 	fmt.Printf("Go Version: %s\n", runtime.Version())
 	fmt.Printf("NumCPU: %d\n", runtime.NumCPU())
 	fmt.Printf("Iterations: %d\n", *iterations)
@@ -169,7 +169,7 @@ func runInferenceBenchmark() {
 		os.Exit(1)
 	}
 
-	fmt.Printf("=== Longbow-Quarrel Inference Benchmark ===\n")
+	fmt.Printf("=== Quarrel Inference Benchmark ===\n")
 	fmt.Printf("Model: %s\n", *modelPath)
 	fmt.Printf("Prompt: %s\n", *prompt)
 	fmt.Printf("Max tokens: %d\n", *maxLen)

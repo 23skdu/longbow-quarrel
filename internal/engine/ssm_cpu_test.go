@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 // syntheticSSMWeights builds a CPUWeights with just enough SSM tensors to

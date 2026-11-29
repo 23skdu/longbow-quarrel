@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 func TestAVX2Scalar_Coverage(t *testing.T) {

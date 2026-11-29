@@ -3,7 +3,7 @@ package engine
 import (
 	"sync"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // ActivationLog stores layer-by-layer activations for debugging

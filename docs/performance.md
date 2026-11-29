@@ -1,4 +1,4 @@
-# Longbow-Quarrel Performance & Benchmark Results (v0.3.0)
+# Quarrel Performance & Benchmark Results (v0.3.0)
 
 > **Version scope.** This document describes release **v0.3.0**, the latest
 > git tag. `main` carries additional unreleased work; see
@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-Longbow-Quarrel v0.3.0 introduces **zero-copy quantized inference**, **SIMD batch dequantization**, **partial GPU layer offloading**, and **SIMD-accelerated MatMul**, yielding substantial gains in memory efficiency and execution throughput:
+Quarrel v0.3.0 introduces **zero-copy quantized inference**, **SIMD batch dequantization**, **partial GPU layer offloading**, and **SIMD-accelerated MatMul**, yielding substantial gains in memory efficiency and execution throughput:
 
 1. **Heap Memory Reduction**: Slashed Go heap memory from **17.9 GB down to < 20 MB** on 4B parameter models (>99.9% reduction), completely eliminating swap thrashing and kernel OOM kills.
 2. **SIMD Matrix-Vector Operations**: Zero-copy dot products for all major quantization formats (`Q8_0`, `Q4_K`, `Q6_K`, `Q2_K`, `Q3_K`, `Q4_0`, `Q5_0`, `Q5_K`, `BF16`) directly on memory-mapped quantized bytes.

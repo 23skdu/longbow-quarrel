@@ -12,13 +12,13 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 )
 
 type BaselineEntry struct {

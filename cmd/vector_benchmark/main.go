@@ -16,9 +16,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 
-	"github.com/23skdu/longbow-quarrel/internal/vector"
+	"github.com/23skdu/quarrel/internal/vector"
 )
 
 var (
@@ -105,7 +105,7 @@ func main() {
 	searches := parseStringList(*searchesFlag)
 
 	fmt.Printf("====================================================================\n")
-	fmt.Printf(">>> Longbow-Quarrel Vector Search Performance & Leak Benchmarking\n")
+	fmt.Printf(">>> Quarrel Vector Search Performance & Leak Benchmarking\n")
 	fmt.Printf("====================================================================\n")
 	fmt.Printf("Vector Counts: %v\n", sizes)
 	fmt.Printf("Dimensions:    %v\n", dims)
@@ -467,7 +467,7 @@ func main() {
 
 func generateMarkdownReport(path string, results []vector.BenchmarkResult, baselineMem, finalMem float64) {
 	var sb strings.Builder
-	sb.WriteString("# Longbow-Quarrel Vector Search Comprehensive Performance Report\n\n")
+	sb.WriteString("# Quarrel Vector Search Comprehensive Performance Report\n\n")
 	fmt.Fprintf(&sb, "Generated on: %s\n\n", time.Now().Format(time.RFC3339))
 	sb.WriteString("## 1. Executive Summary & Configuration\n\n")
 	fmt.Fprintf(&sb, "- **Hardware**: %s (%s), %d CPU Cores\n", runtime.GOARCH, runtime.GOOS, runtime.NumCPU())

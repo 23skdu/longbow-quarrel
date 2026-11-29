@@ -3,7 +3,7 @@ package tokenizer
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 func TestTokenizer_Robustness(t *testing.T) {

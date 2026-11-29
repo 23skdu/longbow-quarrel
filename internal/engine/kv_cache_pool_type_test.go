@@ -5,7 +5,7 @@ package engine
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // TestPagedKVCachePoolElementType checks that the paged KV pool's declared

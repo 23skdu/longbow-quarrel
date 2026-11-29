@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // TestCUDAEngineWithAQuantizedKVCache runs the GPU engine with the

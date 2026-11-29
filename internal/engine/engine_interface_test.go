@@ -3,8 +3,8 @@ package engine
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // The engine interface has a lot of thin delegation methods that nothing

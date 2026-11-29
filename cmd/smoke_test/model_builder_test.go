@@ -5,7 +5,7 @@ package main
 import (
 	"math"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // The mock models of the smoke tests are written with the GGUF writer.

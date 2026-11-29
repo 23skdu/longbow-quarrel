@@ -7,8 +7,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 var ErrModelSwapped = errors.New("inference interrupted: engine model was swapped")

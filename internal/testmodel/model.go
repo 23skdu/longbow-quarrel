@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // Build writes a small but complete llama-style model and returns its

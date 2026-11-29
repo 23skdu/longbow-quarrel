@@ -1,11 +1,11 @@
-# DevSecOps Hardened Docker Compose for Longbow-Quarrel WebUI & Monitoring
+# DevSecOps Hardened Docker Compose for Quarrel WebUI & Monitoring
 services:
   webui:
     build:
       context: .
       dockerfile: Dockerfile.webui
       target: runtime
-    container_name: longbow-quarrel-webui
+    container_name: quarrel-webui
     user: "10001:10001"
     security_opt:
       - no-new-privileges:true
@@ -52,7 +52,7 @@ services:
       context: .
       dockerfile: Dockerfile.webui
       target: runtime-cpu
-    container_name: longbow-quarrel-webui-cpu
+    container_name: quarrel-webui-cpu
     user: "10001:10001"
     security_opt:
       - no-new-privileges:true
@@ -91,7 +91,7 @@ services:
 
   prometheus:
     image: prom/prometheus:v3.15.0
-    container_name: longbow-quarrel-prometheus
+    container_name: quarrel-prometheus
     security_opt:
       - no-new-privileges:true
     cap_drop:
@@ -118,7 +118,7 @@ services:
 
   grafana:
     image: grafana/grafana:13.2.3
-    container_name: longbow-quarrel-grafana
+    container_name: quarrel-grafana
     security_opt:
       - no-new-privileges:true
     cap_drop:
@@ -147,7 +147,7 @@ services:
 
   nginx:
     image: nginx:alpine
-    container_name: longbow-quarrel-nginx
+    container_name: quarrel-nginx
     security_opt:
       - no-new-privileges:true
     ports:

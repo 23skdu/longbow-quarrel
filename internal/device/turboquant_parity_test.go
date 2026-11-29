@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/simd"
 )
 
 // turboQuantReferenceEncode mirrors the CUDA kernel

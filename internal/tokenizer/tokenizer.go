@@ -5,9 +5,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 func New(path string) (*Tokenizer, error) {

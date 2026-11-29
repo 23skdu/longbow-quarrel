@@ -4,7 +4,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 // specStubEngine is a deterministic engine used to drive the speculative

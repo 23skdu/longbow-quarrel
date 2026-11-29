@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/cmd/webui/config"
-	"github.com/23skdu/longbow-quarrel/cmd/webui/templates"
+	"github.com/23skdu/quarrel/cmd/webui/config"
+	"github.com/23skdu/quarrel/cmd/webui/templates"
 )
 
 // TestTheRoutesAreReachable checks the routes through the real router.

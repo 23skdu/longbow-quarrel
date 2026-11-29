@@ -1,9 +1,9 @@
-module github.com/23skdu/longbow-quarrel/cmd/webui
+module github.com/23skdu/quarrel/cmd/webui
 
 go 1.27.4
 
 require (
-	github.com/23skdu/longbow-quarrel v0.0.0
+	github.com/23skdu/quarrel v0.0.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/prometheus/client_golang v1.25.0
 )
@@ -51,6 +51,6 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
-replace github.com/23skdu/longbow-quarrel => ../..
+replace github.com/23skdu/quarrel => ../..
 
 replace github.com/emlgo/eml => github.com/23skdu/emlgo v0.0.0-20261015062852-39bcca0c1034

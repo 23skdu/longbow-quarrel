@@ -5,8 +5,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 )
 
 func main() {

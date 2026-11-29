@@ -2,7 +2,7 @@
 
 package simd
 
-import "github.com/23skdu/longbow-quarrel/internal/mathx"
+import "github.com/23skdu/quarrel/internal/mathx"
 
 // RMSNorm scalar fallback
 func RMSNorm(input, weight, output []float32, rows, cols int, eps float32) {

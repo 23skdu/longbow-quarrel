@@ -7,8 +7,8 @@ package device
 import (
 	"unsafe"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 type DataType int

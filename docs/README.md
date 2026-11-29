@@ -1,4 +1,4 @@
-# Longbow-Quarrel Documentation
+# Quarrel Documentation
 
 | Document | What it covers |
 |----------|----------------|

@@ -35,7 +35,7 @@ A naive implementation of $\mathbf{r} = \mathbf{R}^T \mathbf{r}_y$ requires stri
 $$r_i = \sum_{j=0}^{d-1} R_{j, i} \cdot r_{y, j}$$
 Accessing $R_{j, i}$ for a fixed column $i$ causes non-contiguous stride-$d$ memory accesses, creating cache misses and preventing vectorization.
 
-**Longbow-Quarrel Vectorization Strategy:**
+**Quarrel Vectorization Strategy:**
 We reformulate the matrix-vector multiplication as a linear combination of contiguous rows of $R$:
 $$\vec{\mathbf{r}} = \sum_{j=0}^{d-1} r_{y, j} \cdot \vec{R}_{j, :}$$
 

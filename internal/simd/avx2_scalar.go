@@ -5,7 +5,7 @@ package simd
 import (
 	"unsafe"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // Scalar fallback implementations

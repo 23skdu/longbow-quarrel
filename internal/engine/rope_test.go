@@ -5,8 +5,8 @@ package engine
 import (
 	"testing"
 
-	conf "github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	conf "github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // TestRoPEFrequency_Mistral verifies that Mistral model's RoPE frequency is correctly extracted

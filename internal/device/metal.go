@@ -103,13 +103,13 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/simd"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/logger"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 var allocatedBytes int64

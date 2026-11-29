@@ -8,13 +8,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/logger"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
-	"github.com/23skdu/longbow-quarrel/internal/sampler"
-	"github.com/23skdu/longbow-quarrel/internal/telemetry"
-	"github.com/23skdu/longbow-quarrel/internal/vlm"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/sampler"
+	"github.com/23skdu/quarrel/internal/telemetry"
+	"github.com/23skdu/quarrel/internal/vlm"
 )
 
 // Server handles REST endpoints including orchestration health checks.

@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 // VNNI dot product function pointers (set from avx512.go when VNNI is available)

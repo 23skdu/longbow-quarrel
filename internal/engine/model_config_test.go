@@ -3,7 +3,7 @@ package engine
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 func TestExtractModelConfig_Qwen35(t *testing.T) {

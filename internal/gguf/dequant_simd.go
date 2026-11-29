@@ -3,7 +3,7 @@ package gguf
 import (
 	"encoding/binary"
 
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/simd"
 )
 
 // DequantizeQ4K_SIMD dequantizes Q4_K data with optimized unrolling and parallel workers.

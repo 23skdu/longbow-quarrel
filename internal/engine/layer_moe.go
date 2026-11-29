@@ -5,9 +5,9 @@ package engine
 import (
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/logger"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 // MOELayerForward performs MOE layer forward pass

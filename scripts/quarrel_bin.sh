@@ -1,5 +1,5 @@
 #!/bin/bash
-# Resolve the path to a runnable longbow-quarrel binary.
+# Resolve the path to a runnable quarrel binary.
 #
 # The benchmark and profiling scripts used to look for
 #   bin/quarrel-cuda  and  bin/quarrel-simple
@@ -68,12 +68,12 @@ resolve_quarrel_bin() {
             QUARREL_BIN="$built"
             return 0
         fi
-        echo "error: failed to build the longbow-quarrel binary." >&2
+        echo "error: failed to build the quarrel binary." >&2
         echo "  Build it manually with: make cpu-linux-amd64" >&2
         return 1
     fi
 
-    echo "error: no longbow-quarrel binary found and go is not available." >&2
+    echo "error: no quarrel binary found and go is not available." >&2
     echo "  Build one with: make cpu-linux-amd64   (or: make nvidia)" >&2
     echo "  Or set QUARREL_BIN to an existing binary." >&2
     return 1

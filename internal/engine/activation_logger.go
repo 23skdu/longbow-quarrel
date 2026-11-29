@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // NewActivationLogger creates a new activation logger

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // TestValidateModelFileRejectsACorruptTensorTable checks the load-time

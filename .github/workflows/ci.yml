@@ -965,11 +965,11 @@ jobs:
 
       - name: Build Docker image
         run: |
-          docker build -f ${{ matrix.dockerfile }} -t longbow-quarrel:${{ matrix.tag }} .
+          docker build -f ${{ matrix.dockerfile }} -t quarrel:${{ matrix.tag }} .
 
       - name: Verify Docker image
         run: |
-          docker image inspect longbow-quarrel:${{ matrix.tag }}
+          docker image inspect quarrel:${{ matrix.tag }}
 
   # ===== DOCKER COMPOSE LINT =====
   compose-lint:

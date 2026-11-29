@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 func generateVocabGGUF(path string, vocab []string) error {

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# Longbow-Quarrel Benchmark Regression Gate
+# Quarrel Benchmark Regression Gate
 # ==============================================================================
 # Compares Go benchmarks between two working trees (base vs head) so a latency
 # regression fails CI instead of being scrolled past in an artifact.

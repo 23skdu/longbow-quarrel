@@ -3,7 +3,7 @@ package vector
 import (
 	"math/bits"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // dotFloat32Scalar computes the dot product of two float32 vectors with

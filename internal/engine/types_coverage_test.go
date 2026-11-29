@@ -6,7 +6,7 @@ import (
 
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // TestSequenceManager_GetSequence covers lookup semantics of the sequence

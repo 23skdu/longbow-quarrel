@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/engine"
 )
 
 // templateTokenizer is a TokenizerShim that also exposes a chat template,

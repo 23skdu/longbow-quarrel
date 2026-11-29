@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.4
 # =============================================================================
-# Longbow-Quarrel - Hardened NVIDIA CUDA Build (Compute Capability 8.0 - 9.0+)
+# Quarrel - Hardened NVIDIA CUDA Build (Compute Capability 8.0 - 9.0+)
 # =============================================================================
 # DevSecOps Standards:
 # - Multi-stage build isolating CUDA developer toolkit from runtime container
@@ -70,9 +70,9 @@ RUN go build -trimpath -tags "cuda,nccl" \
 # -----------------------------------------------------------------------------
 FROM nvidia/cuda:13.5.0-runtime-ubuntu24.04 AS runtime
 
-LABEL org.opencontainers.image.title="Longbow-Quarrel (NVIDIA CUDA)" \
+LABEL org.opencontainers.image.title="Quarrel (NVIDIA CUDA)" \
       org.opencontainers.image.description="Accelerated LLM inference engine with CUDA, FlashDecoding, and NCCL" \
-      org.opencontainers.image.vendor="Longbow-Quarrel Project" \
+      org.opencontainers.image.vendor="Quarrel Project" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.base.name="nvidia/cuda:12.9.2-runtime-ubuntu24.04"
 

@@ -77,7 +77,7 @@ var helperOnlyNames = map[string]bool{
 
 // modulePath is the import path of the module. It maps an import path
 // onto the directory that holds it.
-const modulePath = "github.com/23skdu/longbow-quarrel"
+const modulePath = "github.com/23skdu/quarrel"
 
 // packageInfo is what is known about one package in the module.
 type packageInfo struct {

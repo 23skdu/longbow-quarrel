@@ -3,7 +3,7 @@ package tokenizer
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // TestGemma4Tokens checks the tokenizer against a model with the Gemma 4

@@ -21,7 +21,7 @@ import (
 // The constraints below are the exact negation of those three main files, so
 // at most one main is ever compiled into a given build.
 func main() {
-	fmt.Println("Longbow-Quarrel: the requested backend cannot be built for this platform.")
+	fmt.Println("Quarrel: the requested backend cannot be built for this platform.")
 	fmt.Println("  CPU   (default):              go build ./cmd/quarrel")
 	fmt.Println("  Metal (macOS):                 go build -tags metal ./cmd/quarrel")
 	fmt.Println("  CUDA  (Linux x86-64, cgo):    go build -tags cuda ./cmd/quarrel")

@@ -4,7 +4,7 @@ import (
 	"os"
 	"sync"
 
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/simd"
 )
 
 // CPU level constants for the vector kernels. They mirror the levels of

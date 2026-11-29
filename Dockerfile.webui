@@ -15,7 +15,7 @@ RUN apk add --no-cache ca-certificates git build-base
 
 # Copy go.mod and go.sum first for better caching
 # NOTE: cmd/webui is a separate Go module (cmd/webui/go.mod) with
-# `replace github.com/23skdu/longbow-quarrel => ../..`, so both the
+# `replace github.com/23skdu/quarrel => ../..`, so both the
 # root module and the webui module must be copied before building.
 COPY go.mod go.sum* ./
 COPY cmd/webui/go.mod cmd/webui/go.sum* ./cmd/webui/
@@ -42,8 +42,8 @@ FROM --platform=$TARGETPLATFORM nvidia/cuda:13.5.0-runtime-ubuntu24.04 AS runtim
 
 ARG WEBUI_VERSION=dev
 
-LABEL maintainer="Longbow-Quarrel <dev@longbow.example.com>"
-LABEL description="Longbow-Quarrel WebUI - LLM Inference Engine Web Interface"
+LABEL maintainer="Quarrel <dev@longbow.example.com>"
+LABEL description="Quarrel WebUI - LLM Inference Engine Web Interface"
 LABEL version="${WEBUI_VERSION}"
 
 # Install runtime dependencies (align with Dockerfile.nvidia: CUDA 12.4 + cuDNN 9)
@@ -105,8 +105,8 @@ FROM --platform=$TARGETPLATFORM alpine:3.24 AS runtime-cpu
 
 ARG WEBUI_VERSION=dev
 
-LABEL maintainer="Longbow-Quarrel <dev@longbow.example.com>"
-LABEL description="Longbow-Quarrel WebUI - LLM Inference Engine Web Interface (CPU-only)"
+LABEL maintainer="Quarrel <dev@longbow.example.com>"
+LABEL description="Quarrel WebUI - LLM Inference Engine Web Interface (CPU-only)"
 LABEL version="${WEBUI_VERSION}"
 
 # Install runtime dependencies

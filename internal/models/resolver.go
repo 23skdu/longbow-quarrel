@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/23skdu/longbow-quarrel/internal/ollama"
+	"github.com/23skdu/quarrel/internal/ollama"
 )
 
 // SearchDirs returns the standard model directories checked by Quarrel in order of priority.

@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 func FuzzSamplerQualityControl(f *testing.F) {

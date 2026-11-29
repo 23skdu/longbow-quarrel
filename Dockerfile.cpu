@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.4
 # =============================================================================
-# Longbow-Quarrel - Hardened CPU Build (SIMD: AVX2/FMA/VNNI)
+# Quarrel - Hardened CPU Build (SIMD: AVX2/FMA/VNNI)
 # =============================================================================
 # DevSecOps Standards:
 # - Minimal attack surface (multi-stage build, Alpine 3.24)
@@ -48,9 +48,9 @@ RUN go build -trimpath \
 # -----------------------------------------------------------------------------
 FROM alpine:3.24 AS runtime
 
-LABEL org.opencontainers.image.title="Longbow-Quarrel (CPU SIMD)" \
+LABEL org.opencontainers.image.title="Quarrel (CPU SIMD)" \
       org.opencontainers.image.description="High-performance zero-copy LLM inference engine with SIMD vectorization" \
-      org.opencontainers.image.vendor="Longbow-Quarrel Project" \
+      org.opencontainers.image.vendor="Quarrel Project" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.base.name="alpine:3.24"
 

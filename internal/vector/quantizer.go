@@ -3,9 +3,9 @@ package vector
 import (
 	"math/rand"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/simd"
 )
 
 // QuantizeUint8 quantizes a float32 vector into an 8-bit affine Uint8Vector [0, 255].

@@ -1,7 +1,7 @@
 package device
 
 import (
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // GetPrecomputedRotation returns a deterministic orthogonal matrix for the given dimension.

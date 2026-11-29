@@ -11,9 +11,9 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 
-	"github.com/23skdu/longbow-quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/logger"
 )
 
 // LoadFile maps a GGUF file into memory and parses headers/metadata.

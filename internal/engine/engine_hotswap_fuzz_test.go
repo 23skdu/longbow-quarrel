@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 func FuzzEngineHotSwap(f *testing.F) {

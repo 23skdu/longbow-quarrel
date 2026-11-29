@@ -3,9 +3,9 @@ package engine
 import (
 	"fmt"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // The thresholds an activation trace is judged against. A layer whose

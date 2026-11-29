@@ -18,14 +18,14 @@ const (
 	headTemplate = `<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Longbow-Quarrel WebUI</title>
+    <title>Quarrel WebUI</title>
     <link rel="stylesheet" href="/static/css/main.css">
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>`
 
 	headerTemplate = `<header class="header">
             <div class="header-left">
-                <h1>Longbow-Quarrel</h1>
+                <h1>Quarrel</h1>
                 <span class="version">v0.0.1</span>
             </div>
             <div class="header-right">
@@ -151,7 +151,7 @@ const (
                                 <path d="M2 12l10 5 10-5"></path>
                             </svg>
                         </div>
-                        <h2>Welcome to Longbow-Quarrel</h2>
+                        <h2>Welcome to Quarrel</h2>
                         <p>Select a model and start chatting with your AI assistant.</p>
                         <div class="feature-list">
                             <div class="feature">

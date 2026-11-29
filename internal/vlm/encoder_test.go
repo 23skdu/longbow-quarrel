@@ -7,7 +7,7 @@ import (
 	"image/png"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 func createTestPNG(width, height int) []byte {

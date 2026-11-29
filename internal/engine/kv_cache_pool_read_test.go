@@ -1,6 +1,6 @@
 package engine
 
-import "github.com/23skdu/longbow-quarrel/internal/device"
+import "github.com/23skdu/quarrel/internal/device"
 
 // poolValue reads the value the KV pool holds at the given element offset.
 //

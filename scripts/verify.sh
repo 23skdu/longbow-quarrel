@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# Longbow-Quarrel pre-commit verification hook (scripts/verify.sh)
+# Quarrel pre-commit verification hook (scripts/verify.sh)
 # ==============================================================================
 # Installed by `make makehooks` into .git/hooks/pre-commit. Runs the fast
 # quality gates that should block a commit: formatting, vet, lint, security,

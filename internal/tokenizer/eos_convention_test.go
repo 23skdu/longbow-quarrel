@@ -3,7 +3,7 @@ package tokenizer
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // TestTokenIDTwoIsAlwaysEOS pins the convention that token ID 2 is always

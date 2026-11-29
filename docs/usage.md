@@ -1,10 +1,10 @@
-# Longbow-Quarrel Usage Guide (v0.3.0)
+# Quarrel Usage Guide (v0.3.0)
 
 > **Version scope.** This document describes release **v0.3.0**, the latest
 > git tag. `main` carries additional unreleased work; see
 > [roadmap.md](roadmap.md) for what has landed and what is planned.
 
-Comprehensive guide for running inference, configuring GPU layer offloading, loading LoRA adapters, leveraging universal model discovery, and deploying Longbow-Quarrel.
+Comprehensive guide for running inference, configuring GPU layer offloading, loading LoRA adapters, leveraging universal model discovery, and deploying Quarrel.
 
 ---
 
@@ -227,12 +227,12 @@ On CPU, LoRA deltas (`A × B × α/r`) are fused directly into weight matrices a
 ```bash
 # CPU Image with Zero-Copy SIMD
 docker run -p 8080:8080 -v ~/.cache:/root/.cache \
-  ghcr.io/23skdu/longbow-quarrel:latest \
+  ghcr.io/23skdu/quarrel:latest \
   -model Qwen3.5 -prompt "Hello!"
 
 # NVIDIA CUDA GPU Image
 docker run --gpus all -p 8080:8080 -v ~/.cache:/root/.cache \
-  ghcr.io/23skdu/longbow-quarrel:cuda-latest \
+  ghcr.io/23skdu/quarrel:cuda-latest \
   -model mistral -gpu-layers 32
 ```
 

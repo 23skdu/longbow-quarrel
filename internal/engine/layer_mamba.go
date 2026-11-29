@@ -5,7 +5,7 @@ package engine
 import (
 	"fmt"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // Forward executes the Mamba layer

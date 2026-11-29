@@ -6,7 +6,7 @@ import (
 	"log"
 	"sort"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 func main() {

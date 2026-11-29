@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/metrics"
 )
 
 // ===== Activation Flow Audit Tests (Item 2 from docs/next_steps.md) =====

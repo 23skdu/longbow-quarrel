@@ -14,15 +14,15 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/logger"
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
-	"github.com/23skdu/longbow-quarrel/internal/models"
-	"github.com/23skdu/longbow-quarrel/internal/simd"
-	"github.com/23skdu/longbow-quarrel/internal/telemetry"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/models"
+	"github.com/23skdu/quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/telemetry"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 )
 
@@ -62,7 +62,7 @@ var _ = flag.Int("gpu-layers", 0, "Alias for -ngl (ignored on the CPU build)")
 func main() {
 	flag.Usage = func() {
 		out := flag.CommandLine.Output()
-		_, _ = fmt.Fprintf(out, "Longbow-Quarrel - CPU inference server\n\nUsage: %s -model <model.gguf> [options]\n\nOptions:\n", os.Args[0])
+		_, _ = fmt.Fprintf(out, "Quarrel - CPU inference server\n\nUsage: %s -model <model.gguf> [options]\n\nOptions:\n", os.Args[0])
 		flag.PrintDefaults()
 	}
 
@@ -88,7 +88,7 @@ func main() {
 	if simd.SIMDMetricsEnabled() {
 		fmt.Println("SIMD kernel instrumentation: on")
 	}
-	fmt.Printf("=== Longbow-Quarrel (CPU) ===\nModel: %s\n", *cpuModelPath)
+	fmt.Printf("=== Quarrel (CPU) ===\nModel: %s\n", *cpuModelPath)
 
 	// Universal model resolution: accept a bare name like "qwen3" as well as a
 	// path, searching the well-known local model caches.

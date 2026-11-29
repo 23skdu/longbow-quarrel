@@ -7,7 +7,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 func TestPhase3_Integration(t *testing.T) {

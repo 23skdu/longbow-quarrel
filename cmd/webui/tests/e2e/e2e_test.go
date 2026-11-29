@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/cmd/webui/config"
-	"github.com/23skdu/longbow-quarrel/cmd/webui/engine"
-	"github.com/23skdu/longbow-quarrel/cmd/webui/handlers"
+	"github.com/23skdu/quarrel/cmd/webui/config"
+	"github.com/23skdu/quarrel/cmd/webui/engine"
+	"github.com/23skdu/quarrel/cmd/webui/handlers"
 )
 
 func TestFullAPIHealthCheck(t *testing.T) {

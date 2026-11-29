@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# Longbow-Quarrel Consolidated Test Suite Runner
+# Quarrel Consolidated Test Suite Runner
 # ==============================================================================
 # Executes CPU tests, CUDA tests (if GPU/nvcc present), SIMD/VNNI tests,
 # VLM multimodal tests, Grammar/CFG tests, Race detector, and Coverage validation.
@@ -54,7 +54,7 @@ log_skip() {
     ((SKIPPED_STEPS++)) || true
 }
 
-echo -e "${BOLD}Starting Longbow-Quarrel Consolidated Test Suite...${NC}"
+echo -e "${BOLD}Starting Quarrel Consolidated Test Suite...${NC}"
 echo -e "Host: $(uname -s) $(uname -m), Go: $(go version)"
 
 # ------------------------------------------------------------------------------

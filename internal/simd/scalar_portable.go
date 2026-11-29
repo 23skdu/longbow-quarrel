@@ -2,7 +2,7 @@
 
 package simd
 
-import "github.com/23skdu/longbow-quarrel/internal/mathx"
+import "github.com/23skdu/quarrel/internal/mathx"
 
 // The scalar reference implementations of the kernels.
 //

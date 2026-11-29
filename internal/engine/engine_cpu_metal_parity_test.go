@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 // TestCPUAndMetalAgree runs the same model on the CPU and on Apple Silicon

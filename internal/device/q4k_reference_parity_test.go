@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // TestQ4KDecoderMatchesTheReference compares the production Q4_K decoder

@@ -1,4 +1,4 @@
-# Longbow-Quarrel Features and Comparison
+# Quarrel Features and Comparison
 
 > **Version scope.** This document describes release **v0.3.0**, the latest
 > git tag. `main` carries additional unreleased work; see
@@ -131,7 +131,7 @@ not the K-quants.
 
 | Engine | Language | License | Primary Backend | GPU Support |
 |--------|----------|---------|-----------------|-------------|
-| **Longbow-Quarrel** | Go | Open Source | CPU (SIMD) + CUDA + Metal | NVIDIA, Apple Silicon |
+| **Quarrel** | Go | Open Source | CPU (SIMD) + CUDA + Metal | NVIDIA, Apple Silicon |
 | **llama.cpp** | C/C++ | MIT | CPU (SIMD) + CUDA + Metal + Vulkan | NVIDIA, AMD, Apple, Intel |
 | **vLLM** | Python/C++ | Apache 2.0 | CUDA (PagedAttention) | NVIDIA only |
 | **Ollama** | Go | MIT | llama.cpp wrapper | NVIDIA, Apple |

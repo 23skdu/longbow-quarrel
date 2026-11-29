@@ -2,7 +2,7 @@
 
 package engine
 
-import "github.com/23skdu/longbow-quarrel/internal/device"
+import "github.com/23skdu/quarrel/internal/device"
 
 // releasedElementCount reports how many elements a tensor still holds after
 // Free.

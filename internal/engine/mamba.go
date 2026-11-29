@@ -3,8 +3,8 @@
 package engine
 
 import (
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/logger"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/logger"
 )
 
 // detectMambaLayers determines the Mamba layer pattern from model metadata

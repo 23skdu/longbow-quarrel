@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // TestQ6K_DequantizationReference compares our Q6K dequantization against llama.cpp reference

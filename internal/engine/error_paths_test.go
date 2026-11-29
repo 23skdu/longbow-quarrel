@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 func TestGGUF_Error_Coverage(t *testing.T) {

@@ -1,7 +1,7 @@
 package engine
 
 import (
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 // CacheView holds the tensors and metadata required for attention

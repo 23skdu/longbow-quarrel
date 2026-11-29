@@ -3,7 +3,7 @@ package engine
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/testmodel"
+	"github.com/23skdu/quarrel/internal/testmodel"
 )
 
 // buildTestGGUF writes a small but complete llama-style model.

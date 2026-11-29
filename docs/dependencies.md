@@ -15,7 +15,7 @@ go run ./scripts/vacuous_tests          # unrelated but part of the gate
 
 ---
 
-## Go module — root (`github.com/23skdu/longbow-quarrel`)
+## Go module — root (`github.com/23skdu/quarrel`)
 
 Toolchain: `go 1.27.4`
 
@@ -129,7 +129,7 @@ gated separately behind `-tags emlfast`.
 
 ## Go module — `cmd/webui` (separate module)
 
-`cmd/webui` is its own module and uses `replace github.com/23skdu/longbow-quarrel => ../..`,
+`cmd/webui` is its own module and uses `replace github.com/23skdu/quarrel => ../..`,
 so it must be tidied separately. It was a full version behind the root module
 (arrow-go 18.7.0, lz4 4.1.29, x/net 0.58.0, x/sys 0.47.0, x/text 0.41.0,
 genproto Sept-04 pseudo-versions, grpc 1.83.2) and is now aligned with the root.

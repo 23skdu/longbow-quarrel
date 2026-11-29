@@ -19,9 +19,9 @@ import (
 	"sync/atomic"
 	"unsafe"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/simd"
 )
 
 var ErrOOM = errors.New("OOM: memory limit exceeded")

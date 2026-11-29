@@ -1,4 +1,4 @@
-# Longbow-Quarrel Roadmap
+# Quarrel Roadmap
 
 > **Scope.** This document is the single record of the engineering work
 > that is **not finished**. It merges the engine roadmap, the vector-search

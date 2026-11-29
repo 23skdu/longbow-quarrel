@@ -1,11 +1,11 @@
 openapi: 3.0.3
 info:
-  title: Longbow-Quarrel WebUI API
-  description: REST API for the Longbow-Quarrel LLM inference engine web interface
+  title: Quarrel WebUI API
+  description: REST API for the Quarrel LLM inference engine web interface
   version: 0.0.1
   contact:
-    name: Longbow-Quarrel
-    url: https://github.com/23skdu/longbow-quarrel
+    name: Quarrel
+    url: https://github.com/23skdu/quarrel
 
 servers:
   - url: http://localhost:8080
@@ -406,5 +406,5 @@ security:
   - ApiKeyAuth: []
 
 externalDocs:
-  description: Longbow-Quarrel GitHub Repository
-  url: https://github.com/23skdu/longbow-quarrel
+  description: Quarrel GitHub Repository
+  url: https://github.com/23skdu/quarrel

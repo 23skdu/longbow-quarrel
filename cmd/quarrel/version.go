@@ -55,5 +55,5 @@ func handleVersionFlag() bool {
 }
 
 func printVersion() {
-	fmt.Printf("longbow-quarrel %s (built %s)\n", Version, BuildTime)
+	fmt.Printf("quarrel %s (built %s)\n", Version, BuildTime)
 }

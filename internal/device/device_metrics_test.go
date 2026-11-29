@@ -5,7 +5,7 @@ package device
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/metrics"
+	"github.com/23skdu/quarrel/internal/metrics"
 	"github.com/prometheus/client_golang/prometheus/testutil"
 )
 

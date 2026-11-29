@@ -1,8 +1,8 @@
 {
-  "name": "longbow-quarrel-webui-tests",
+  "name": "quarrel-webui-tests",
   "version": "0.1.0",
   "private": true,
-  "description": "Browser tests for the Longbow-Quarrel WebUI",
+  "description": "Browser tests for the Quarrel WebUI",
   "scripts": {
     "test": "playwright test",
     "test:headed": "playwright test --headed",

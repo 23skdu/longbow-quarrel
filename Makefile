@@ -1,4 +1,4 @@
-# Longbow-Quarrel Makefile
+# Quarrel Makefile
 # Build, security, memory, static analysis, testing, and observability targets.
 
 SHELL := /bin/bash
@@ -377,11 +377,11 @@ fuzz: test-fuzz
 # Container targets
 docker-build-cpu:
 	@echo "Building CPU Docker image..."
-	$(DOCKER) build -f Dockerfile.cpu -t longbow-quarrel:$(IMAGE_TAG) .
+	$(DOCKER) build -f Dockerfile.cpu -t quarrel:$(IMAGE_TAG) .
 
 docker-build-nvidia:
 	@echo "Building NVIDIA GPU Docker image..."
-	$(DOCKER) build -f Dockerfile.nvidia -t longbow-quarrel-nvidia:$(IMAGE_TAG) .
+	$(DOCKER) build -f Dockerfile.nvidia -t quarrel-nvidia:$(IMAGE_TAG) .
 
 docker-build-all: docker-build-cpu docker-build-nvidia
 	@echo "All Docker container images built successfully."

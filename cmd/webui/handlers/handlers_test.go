@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-quarrel/cmd/webui/handlers"
+	"github.com/23skdu/quarrel/cmd/webui/handlers"
 )
 
 func TestHealthHandler(t *testing.T) {

@@ -2,7 +2,7 @@
 #
 # benchmark_engines.sh — Cross-engine inference benchmark suite
 #
-# Compares longbow-quarrel against llama.cpp (llama-bench) and ollama
+# Compares quarrel against llama.cpp (llama-bench) and ollama
 # for prompt processing (pp) and text generation (tg) throughput.
 #
 # Usage:
@@ -163,7 +163,7 @@ calc_stats() {
 
 # ── Benchmark: quarrel ──────────────────────────────────────────────────
 bench_quarrel() {
-    log "Benchmarking longbow-quarrel..."
+    log "Benchmarking quarrel..."
     local tps_values=()
     local pp_tps_values=()
     local output_text=""
@@ -321,7 +321,7 @@ bench_ollama() {
 main() {
     echo ""
     echo -e "${BOLD}╔══════════════════════════════════════════════════════════╗${NC}"
-    echo -e "${BOLD}║     Longbow-Quarrel Cross-Engine Benchmark Suite       ║${NC}"
+    echo -e "${BOLD}║     Quarrel Cross-Engine Benchmark Suite       ║${NC}"
     echo -e "${BOLD}╚══════════════════════════════════════════════════════════╝${NC}"
     echo ""
     echo -e "  Model:      ${CYAN}$(basename "$MODEL")${NC}"

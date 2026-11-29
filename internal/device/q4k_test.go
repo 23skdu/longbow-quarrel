@@ -10,7 +10,7 @@ import (
 
 	"encoding/binary"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 func TestQ4K_Correctness(t *testing.T) {

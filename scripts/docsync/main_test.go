@@ -357,12 +357,12 @@ func TestTheCrossLinksResolve(t *testing.T) {
 // TestAnchorSlug checks the shape of the anchor a heading makes.
 func TestAnchorSlug(t *testing.T) {
 	cases := map[string]string{
-		"The vector search":                "the-vector-search",
-		"2. Quantization and formats":      "2-quantization-and-formats",
-		"10. Vector search":                "10-vector-search",
-		"The `code` in it":                 "the-code-in-it",
-		"WebUI (Templ)":                    "webui-templ",
-		"Longbow-Quarrel: Cloud (Phase 4)": "longbow-quarrel-cloud-phase-4",
+		"The vector search":           "the-vector-search",
+		"2. Quantization and formats": "2-quantization-and-formats",
+		"10. Vector search":           "10-vector-search",
+		"The `code` in it":            "the-code-in-it",
+		"WebUI (Templ)":               "webui-templ",
+		"Quarrel: Cloud (Phase 4)":    "quarrel-cloud-phase-4",
 	}
 	for heading, want := range cases {
 		if got := anchorSlug(heading); got != want {

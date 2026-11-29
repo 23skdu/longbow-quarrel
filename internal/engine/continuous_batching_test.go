@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 func TestContinuousBatchManager_Lifecycle(t *testing.T) {

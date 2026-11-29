@@ -1,7 +1,7 @@
 replicaCount: 1
 
 image:
-  repository: ghcr.io/23skdu/longbow-quarrel
+  repository: ghcr.io/23skdu/quarrel
   pullPolicy: IfNotPresent
   tag: "latest"
 

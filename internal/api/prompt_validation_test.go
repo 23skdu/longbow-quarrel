@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 // idOnlyTokenizer encodes every prompt to a single chosen id and reports a

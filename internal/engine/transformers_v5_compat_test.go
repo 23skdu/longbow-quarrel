@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/simd"
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 )
 
 func TestTokenizerParityV5(t *testing.T) {

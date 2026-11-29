@@ -1,6 +1,6 @@
-# Longbow-Quarrel Architecture
+# Quarrel Architecture
 
-Comprehensive architectural overview of Longbow-Quarrel (v0.3.0), covering execution pipelines, memory layout, hybrid layer offloading, and multi-backend acceleration.
+Comprehensive architectural overview of Quarrel (v0.3.0), covering execution pipelines, memory layout, hybrid layer offloading, and multi-backend acceleration.
 
 ---
 
@@ -28,7 +28,7 @@ Comprehensive architectural overview of Longbow-Quarrel (v0.3.0), covering execu
 
 In traditional CPU inference engines, weights are dequantized upfront into `[]float32` slices on the heap. For a 4B parameter model in Q8_0 (4.4 GB on disk), upfront dequantization allocates **17.9 GB of heap memory**, leading to swapping and Out-Of-Memory (OOM) failures.
 
-Longbow-Quarrel eliminates this overhead via:
+Quarrel eliminates this overhead via:
 
 1. **Zero-Copy Matrix-Vector Multiplication:** the dot product of an
    activation and a weight is evaluated directly over the quantized bytes
@@ -45,7 +45,7 @@ Longbow-Quarrel eliminates this overhead via:
 
 ## 3. Partial GPU Layer Offloading Architecture
 
-When a model exceeds available GPU VRAM, Longbow-Quarrel splits transformer layers dynamically:
+When a model exceeds available GPU VRAM, Quarrel splits transformer layers dynamically:
 
 ```
   token → GPU embedding
@@ -80,7 +80,7 @@ Quarrel dynamically parses model metadata across model families without hardcode
 
 ## 5. PromptCache & Chat Template Pipeline
 
-Longbow-Quarrel implements a two-stage prompt preparation pipeline:
+Quarrel implements a two-stage prompt preparation pipeline:
 
 1. **Radix-Tree Prefix Caching (`prompt_cache.go`):**
    - Tokenized prompt segments are stored in a radix tree keyed by token ID sequences. Common prefixes (system prompts, repeated conversation turns) are cached so that only the delta of new tokens requires tokenization and prompt construction on subsequent requests.
@@ -180,7 +180,7 @@ weight.
 
 ## 9. LoRA Adapter Architecture
 
-Longbow-Quarrel supports Low-Rank Adaptation (LoRA) adapters with backend-specific load strategies:
+Quarrel supports Low-Rank Adaptation (LoRA) adapters with backend-specific load strategies:
 
 - **CPU (`lora.go`):** Adapters are merged on load — the low-rank weight matrices are decompressed and fused into the base model's weight tensors at initialization time. This avoids runtime dispatch overhead and integrates seamlessly with the zero-copy matvec pipeline, since the merged weights are written back into the memory-mapped base model region.
 

@@ -8,7 +8,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 func TestDequantFloat16AndBF16Coverage(t *testing.T) {

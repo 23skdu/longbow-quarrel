@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 func TestActivationTraceTracker_New(t *testing.T) {

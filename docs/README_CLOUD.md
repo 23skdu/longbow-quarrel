@@ -1,6 +1,6 @@
-# Longbow-Quarrel: Cloud-Native Deployment Guide (Phase 4)
+# Quarrel: Cloud-Native Deployment Guide (Phase 4)
 
-This guide provides the necessary infrastructure patterns for deploying Longbow-Quarrel within a Kubernetes-orchestrated environment.
+This guide provides the necessary infrastructure patterns for deploying Quarrel within a Kubernetes-orchestrated environment.
 
 ## 1. Kubernetes Resource Limits
 
@@ -53,7 +53,7 @@ readinessProbe:
 
 ## 3. Graceful Degradation
 
-Longbow-Quarrel implements **Proactive Fault Tolerance**. When memory pressure exceeds 95% of the configured `MaxMemory`, the engine will:
+Quarrel implements **Proactive Fault Tolerance**. When memory pressure exceeds 95% of the configured `MaxMemory`, the engine will:
 1.  Return `503 Service Unavailable` for new inference requests.
 2.  Maintain responsiveness of the `/healthz` endpoint to prevent the pod from being restarted.
 3.  Automatically resume normal operations when memory is freed (e.g., after long-running sequences finish).

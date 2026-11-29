@@ -1,4 +1,4 @@
-# Longbow-Quarrel API Reference
+# Quarrel API Reference
 
 > **Scope.** This document describes release **v0.3.0**'s API. `main`
 > carries additional unreleased work; see [roadmap.md](roadmap.md) for

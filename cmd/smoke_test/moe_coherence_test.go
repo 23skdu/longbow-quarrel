@@ -6,9 +6,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/engine"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // generateMoeTestGGUF creates a mock GGUF with Nemotron-like MoE metadata

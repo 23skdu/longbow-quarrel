@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	conf "github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/device"
+	conf "github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/device"
 )
 
 func TestPagedKVCache_Lifecycle(t *testing.T) {

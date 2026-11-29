@@ -7,7 +7,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/engine"
+	"github.com/23skdu/quarrel/internal/engine"
 )
 
 // specMockEngine records which engine served a request and remembers the

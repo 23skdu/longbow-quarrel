@@ -6,8 +6,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 // LoRAWeight holds the rank matrices for a single projection (e.g., blk.0.attn_q).

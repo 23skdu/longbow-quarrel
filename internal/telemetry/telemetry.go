@@ -21,7 +21,7 @@ import (
 var (
 	tracer     trace.Tracer
 	once       sync.Once
-	tracerName = "github.com/23skdu/longbow-quarrel"
+	tracerName = "github.com/23skdu/quarrel"
 )
 
 var newResource = resource.New
@@ -31,7 +31,7 @@ func InitTracer() func(context.Context) error {
 
 	res, err := newResource(ctx,
 		resource.WithAttributes(
-			semconv.ServiceNameKey.String("longbow-quarrel"),
+			semconv.ServiceNameKey.String("quarrel"),
 		),
 	)
 	if err != nil {
@@ -124,7 +124,7 @@ func StartSpan(ctx context.Context, name string) (context.Context, trace.Span) {
 func StartRequestSpan(ctx context.Context, requestID, model string) (context.Context, trace.Span) {
 	ctx, span := StartSpan(ctx, "llm.request")
 	span.SetAttributes(
-		semconv.ServiceNameKey.String("longbow-quarrel"),
+		semconv.ServiceNameKey.String("quarrel"),
 	)
 	span.AddEvent("request_started")
 	return ctx, span

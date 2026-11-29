@@ -4,7 +4,7 @@
 > git tag. `main` carries additional unreleased work; see
 > [roadmap.md](roadmap.md) for what has landed and what is planned.
 
-Comprehensive Prometheus metrics reference for monitoring inference performance, GPU layer offloading, TurboQuant compression, model behavior, and system health in Longbow-Quarrel.
+Comprehensive Prometheus metrics reference for monitoring inference performance, GPU layer offloading, TurboQuant compression, model behavior, and system health in Quarrel.
 
 ---
 

@@ -6,7 +6,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/23skdu/longbow-quarrel/cmd/webui/templates"
+	"github.com/23skdu/quarrel/cmd/webui/templates"
 )
 
 func IndexHandler() http.HandlerFunc {

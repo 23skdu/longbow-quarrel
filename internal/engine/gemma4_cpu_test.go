@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 // syntheticGemma4Weights builds a CPUWeights with the tensors the Gemma 4

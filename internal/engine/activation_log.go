@@ -3,7 +3,7 @@ package engine
 import (
 	"math"
 
-	"github.com/23skdu/longbow-quarrel/internal/mathx"
+	"github.com/23skdu/quarrel/internal/mathx"
 )
 
 // logLayerActivations records one layer's activations in the activation log.

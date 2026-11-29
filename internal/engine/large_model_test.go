@@ -9,9 +9,9 @@ import (
 	"os"
 	"testing"
 
-	conf "github.com/23skdu/longbow-quarrel/internal/config"
-	"github.com/23skdu/longbow-quarrel/internal/device"
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
+	conf "github.com/23skdu/quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/device"
+	"github.com/23skdu/quarrel/internal/gguf"
 )
 
 func ValidateInputTokens(tokens []int, vocabSize int) ([]int, error) {

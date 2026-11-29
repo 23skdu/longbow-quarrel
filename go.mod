@@ -1,4 +1,4 @@
-module github.com/23skdu/longbow-quarrel
+module github.com/23skdu/quarrel
 
 go 1.27.4
 

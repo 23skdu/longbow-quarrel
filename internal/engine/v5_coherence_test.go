@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/tokenizer"
+	"github.com/23skdu/quarrel/internal/tokenizer"
 )
 
 func jaccardSimilarity(a, b []int) float64 {

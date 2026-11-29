@@ -64,7 +64,7 @@ package_coverage() {
     prefix="${prefix%/...}"
     prefix="${prefix//\//\/}"
 
-    awk -v prefix="longbow-quarrel/${prefix}" '
+    awk -v prefix="quarrel/${prefix}" '
         NR == 1 && $0 ~ /^mode:/ { next }
         {
             path = $1

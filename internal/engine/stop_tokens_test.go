@@ -3,7 +3,7 @@ package engine
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/config"
+	"github.com/23skdu/quarrel/internal/config"
 )
 
 // TestStopTokenSet checks the lookup-set helper.

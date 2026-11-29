@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/23skdu/longbow-quarrel/internal/gguf"
-	"github.com/23skdu/longbow-quarrel/internal/simd"
+	"github.com/23skdu/quarrel/internal/gguf"
+	"github.com/23skdu/quarrel/internal/simd"
 )
 
 // TestQ4K_CPUGPUParity checks that the CPU and the GPU decode the same
